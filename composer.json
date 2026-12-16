@@ -22,7 +22,7 @@
     },
     "require": {
         "php": ">=8.5",
-        "ibexa/core": "~6.0.x-dev",
+        "ibexa/core": "~6.0.0",
         "pagerfanta/pagerfanta": "^4.11",
         "symfony/config": "^8.1",
         "symfony/dependency-injection": "^8.1",
@@ -34,10 +34,10 @@
     },
     "require-dev": {
         "ibexa/code-style": "~2.3.1",
-        "ibexa/doctrine-migrations": "~6.0.x-dev",
-        "ibexa/doctrine-schema": "~6.0.x-dev",
+        "ibexa/doctrine-migrations": "~6.0.0",
+        "ibexa/doctrine-schema": "~6.0.0",
         "ibexa/phpstan": "~6.0.x-dev",
-        "ibexa/rector": "~6.0.x-dev",
+        "ibexa/rector": "~6.0.0",
         "matthiasnoback/symfony-dependency-injection-test": "^6.0",
         "phpstan/phpstan": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",
